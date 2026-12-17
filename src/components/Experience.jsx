@@ -12,7 +12,7 @@ const experiences = [
     },
     {
         id: 2,
-        period: "Dec 2025 - Present",
+        period: "Dec 2025 - Jan 2026",
         company: "DAC",
         role: "Operator Line Assembly",
         description: "Internship at DAC Cirebon, working as a line assembly operator in charge of Cortana, opening BitLocker, Windows activation, and laptop assembly.",
