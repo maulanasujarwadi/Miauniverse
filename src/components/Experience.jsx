@@ -1,8 +1,17 @@
 import React from 'react';
 
 const experiences = [
-    {
+     {
         id: 1,
+        period: "Nov 2026 - Present",
+        company: "Kementrian ATR/BPN Kab. Kuningan",
+        role: "Surveying & Mapping",
+        description: "Building automation scripts for land data processing, validating spatial land parcels (KW456) using LibreCAD and AutoCAD Map 3D, and managing digital land archive synchronization.",
+        tags: ["Javascript", "AutoCad", "Python", "Microsoft"],
+        icon: "design_services"
+    },
+    {
+        id: 2,
         period: "Dec 2025 - Present",
         company: "DAC",
         role: "Operator Line Assembly",
@@ -11,7 +20,7 @@ const experiences = [
         icon: "design_services"
     },
     {
-        id: 2,
+        id: 3,
         period: "Jun 2025 - Present",
         company: "STMIK IKMI",
         role: "Face Recognition Research",
@@ -20,7 +29,7 @@ const experiences = [
         icon: "design_services"
     },
     {
-        id: 3,
+        id: 4,
         period: "Dec 2024 - Jan 2025",
         company: "Build With Angga",
         role: "UI/UX Developer and Learning Laravel 11",
@@ -29,7 +38,7 @@ const experiences = [
         icon: "code"
     },
     {
-        id: 4,
+        id: 5,
         period: "Feb 2024 - Jun 2024",
         company: "Kampus Merdeka",
         role: "Student Exchange",
